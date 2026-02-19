@@ -1,0 +1,68 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "699771140e98ba5c96c4676e",
+  "description": "Researches current price movements, trends, support/resistance levels, and notable news for each stock in the user's watchlist. Generates a structured morning analysis report and sends it via email.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "stock_analyses": [
+      {
+        "ticker": "string",
+        "company_name": "string",
+        "current_price": "string",
+        "price_change": "string",
+        "change_percent": "string",
+        "trend": "string",
+        "support_level": "string",
+        "resistance_level": "string",
+        "volume_assessment": "string",
+        "news_highlights": "string"
+      }
+    ],
+    "top_gainer": {
+      "ticker": "string",
+      "change_percent": "string"
+    },
+    "top_loser": {
+      "ticker": "string",
+      "change_percent": "string"
+    },
+    "action_items": [
+      "string"
+    ],
+    "report_date": "string",
+    "email_status": "string"
+  },
+  "example_response": {
+    "executive_summary": "Overall market context and portfolio highlights",
+    "stock_analyses": [
+      {
+        "ticker": "Stock ticker symbol",
+        "company_name": "Full company name",
+        "current_price": "Current stock price",
+        "price_change": "Price change amount",
+        "change_percent": "Percentage change",
+        "trend": "Bullish, Bearish, or Neutral",
+        "support_level": "Key support level",
+        "resistance_level": "Key resistance level",
+        "volume_assessment": "Volume relative to average",
+        "news_highlights": "Notable recent news"
+      }
+    ],
+    "top_gainer": {
+      "ticker": "sample string",
+      "change_percent": "sample string"
+    },
+    "top_loser": {
+      "ticker": "sample string",
+      "change_percent": "sample string"
+    },
+    "action_items": [
+      "sample string"
+    ],
+    "report_date": "Date of the report",
+    "email_status": "Status of email delivery"
+  }
+}

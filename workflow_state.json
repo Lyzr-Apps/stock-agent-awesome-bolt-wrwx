@@ -1,0 +1,22 @@
+{
+  "agents": [
+    {
+      "agent_id": "699771140e98ba5c96c4676e",
+      "agent_name": "Stock Analysis Agent",
+      "agent_provider": "perplexity",
+      "agent_model": "sonar-pro",
+      "node_id": "stock_analysis_agent"
+    }
+  ],
+  "schedules": [
+    {
+      "schedule_id": "6997711b399dfadeac37bc2d",
+      "agent_id": "699771140e98ba5c96c4676e",
+      "schedule_cron": "0 7 * * *",
+      "schedule_timezone": "America/New_York",
+      "message": "Analyze the following watchlist stocks and send the morning report: AAPL, MSFT, GOOGL, AMZN, TSLA. Send the report to the configured email address.",
+      "is_active": true,
+      "next_run_time": "2026-02-20T07:00:00-05:00"
+    }
+  ]
+}
